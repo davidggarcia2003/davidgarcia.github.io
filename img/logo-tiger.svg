@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 30" width="200" height="60">
+  <title>Palavra Tigre em SVG</title>
+  
+  <style>
+    .texto {
+      font-family: sans-serif;
+      font-size: 24px;
+      fill: black;
+      font-weight: bold;
+    }
+  </style>
+
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" class="texto">
+    Tigre
+  </text>
+</svg>
